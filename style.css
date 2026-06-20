@@ -1,0 +1,51 @@
+
+ body{
+   background-color:black;
+ }
+
+#question{
+  text-align:center;
+  
+}
+
+#btn1{
+  width:50%;
+  height:30%;
+  font-size:15px;
+  background-color:#AFF299;
+    margin-bottom:5%;
+  outlne:none;
+  border:none;
+  border-radius:5px;
+
+  
+}
+#btn2{
+   width:50%;
+  height:30%;
+   font-size:15px;
+  background-color:#AFF299;
+    margin-bottom:5%;
+  outlne:none;
+  border:none;
+  border-radius:5px;
+}
+#btn3{
+   width:50%;
+  height:30%;
+   font-size:15px;
+  background-color:#AFF299;
+    margin-bottom:5%;
+  outlne:none;
+  border:none;
+  border-radius:5px;
+}
+#container{
+  margin-left:35%;
+   background:#81C8F7;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  text-align: center;
+box-shadow:black;
+}
